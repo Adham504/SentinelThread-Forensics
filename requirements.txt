@@ -1,0 +1,16 @@
+# --- Core UI Framework ---
+streamlit==1.32.0
+
+# --- Data Orchestration ---
+pandas>=2.1.0
+numpy>=1.24.0
+
+# --- Visualization & Forensics ---
+plotly>=5.18.0
+streamlit-agraph==0.0.45
+
+# --- Networking & Intelligence ---
+requests>=2.31.0
+
+# --- System & Utilities ---
+python-dotenv>=1.0.0

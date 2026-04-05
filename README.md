@@ -66,7 +66,7 @@ streamlit run app.py
 ```text
 SentinelThread/
 ├── bin/              # Forensic Binaries (Exempt from Git)
-├── logs/             # Temporary artifact storage
+├── logs/             # Where you store the .evtx file to process
 ├── output/           # Generated JSON/CSV results
 ├── rules/            # Hayabusa/Sigma detection logic
 ├── sigma_repo/       # Extended community rules
@@ -77,12 +77,5 @@ SentinelThread/
 └── requirements.txt
 ```
 
-## ⚖️ Legal & Ethical Use
 
-This tool is designed for **authorized forensic analysis and educational research only.** Ensure you have explicit permission before analyzing logs. The developer assumes no liability for misuse or unauthorized data access.
-
-## 👤 About the Author
-
-**Adham Ayman**
-A cybersecurity guy :)
 
